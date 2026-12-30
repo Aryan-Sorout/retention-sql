@@ -1,5 +1,7 @@
 # When did repeat buying slow down?
 
+[AI & analytics portfolio](https://github.com/Aryan-Sorout/Projects) · Product analytics · SQL
+
 First-month repeat buying fell from 45.6% in cohort six to 34.1% in cohort seven. Blank cells represent future months. Cohort twelve has no follow-up yet.
 
 ![Analysis results](report.png)
